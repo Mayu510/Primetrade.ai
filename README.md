@@ -32,3 +32,10 @@ The goal of this task is to understand how market sentiment (Fear/Greed) affects
 ### How to Run
 1. Open the notebook  
 2. Install required libraries:
+   pip install pandas matplotlib seaborn
+3. Run all cells in the notebook
+
+---
+
+### Files Included
+- analysis.ipynb → main notebook with code and results
