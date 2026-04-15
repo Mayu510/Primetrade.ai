@@ -38,4 +38,4 @@ The goal of this task is to understand how market sentiment (Fear/Greed) affects
 ---
 
 ### Files Included
-- analysis.ipynb → main notebook with code and results
+- Analysis.ipynb → main notebook with code and results
